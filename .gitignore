@@ -1,0 +1,28 @@
+# Frontend
+instagram-frontend/node_modules/
+instagram-frontend/dist/
+instagram-frontend/.vite/
+
+# Backend Maven build
+Instagram2/**/target/
+Instagram2/**/*.log
+
+# Uploads
+Instagram2/uploads/
+uploads/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
